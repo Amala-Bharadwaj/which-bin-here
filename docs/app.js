@@ -103,8 +103,8 @@ function describe(ans, c) {
   const pct = Math.round(ans.confidence * 100);
   if (ans.kind === "listed") return { tag: "On the city list", head: bin.name, how: `${CITIES[c].name} lists "${ans.listed[0].display}" in its own sorting guide.` };
   if (ans.kind === "depends") return { tag: "Depends", head: "It depends", how: `${CITIES[c].name} lists more than one version of this item, and they go in different places.` };
-  if (ans.kind === "predicted") return { tag: `Predicted, ${pct}% sure`, head: bin.name, how: `${CITIES[c].name} does not list this item. The model learned ${CITIES[c].name}'s rules from its list and is ${pct}% sure.` };
-  return { tag: "Not sure", head: "Not sure", how: `${CITIES[c].name} does not list this item and the model is only ${pct}% sure. Best guess: ${bin.name}. Check with the city before you throw it in.` };
+  if (ans.kind === "predicted") return { tag: `Predicted, ${pct}% sure`, head: bin.name, how: `${CITIES[c].name}'s list does not have this exact item. The model learned ${CITIES[c].name}'s rules from its list and is ${pct}% sure.` };
+  return { tag: "Not sure", head: "Not sure", how: `${CITIES[c].name}'s list does not have this exact item and the model is only ${pct}% sure. Best guess: ${bin.name}. Check with the city before you throw it in.` };
 }
 
 function renderDetail(ans) {
@@ -237,6 +237,7 @@ init();
 $("verdict").textContent = "Loading the three cities' rules...";
 Promise.all([fetch("data/model.json").then(r => r.json()), fetch("data/items.json").then(r => r.json())]).then(([model, items]) => {
   sorter = new Sorter(model, items);
+  document.body.dataset.ready = "1";
   $("verdict").textContent = "Pick a city and type an item.";
   const item = params.get("item");
   if (item) run(item);
