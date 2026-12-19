@@ -1,0 +1,546 @@
+{
+ "within_city": {
+  "toronto": {
+   "rows": 2530,
+   "items": 2206,
+   "majority": 0.42371541501976284,
+   "nearest": 0.6094861660079052,
+   "own": 0.6873517786561265,
+   "other": 0.5177865612648221,
+   "pooled": 0.6944664031620553,
+   "adapted": 0.6932806324110672
+  },
+  "hawkesbury": {
+   "rows": 444,
+   "items": 444,
+   "majority": 0.5315315315315315,
+   "nearest": 0.6711711711711712,
+   "own": 0.6936936936936937,
+   "other": 0.6824324324324325,
+   "pooled": 0.7207207207207207,
+   "adapted": 0.7432432432432432
+  },
+  "brisbane": {
+   "rows": 294,
+   "items": 294,
+   "majority": 0.3707482993197279,
+   "nearest": 0.5340136054421769,
+   "own": 0.5612244897959183,
+   "other": 0.7142857142857143,
+   "pooled": 0.717687074829932,
+   "adapted": 0.717687074829932
+  }
+ },
+ "cross_city": {
+  "toronto->hawkesbury": 0.6373873873873874,
+  "toronto->brisbane": 0.6598639455782312,
+  "hawkesbury->toronto": 0.4541501976284585,
+  "hawkesbury->brisbane": 0.6258503401360545,
+  "brisbane->toronto": 0.5197628458498024,
+  "brisbane->hawkesbury": 0.6599099099099099
+ },
+ "abstain": {
+  "toronto": [
+   {
+    "threshold": 0.3,
+    "answered": 0.9992094861660079,
+    "accuracy": 0.6934335443037974
+   },
+   {
+    "threshold": 0.35,
+    "answered": 0.9964426877470356,
+    "accuracy": 0.6949623165410551
+   },
+   {
+    "threshold": 0.4,
+    "answered": 0.9853754940711462,
+    "accuracy": 0.7007621339751303
+   },
+   {
+    "threshold": 0.45,
+    "answered": 0.9640316205533597,
+    "accuracy": 0.7060270602706027
+   },
+   {
+    "threshold": 0.5,
+    "answered": 0.9209486166007905,
+    "accuracy": 0.7236051502145923
+   },
+   {
+    "threshold": 0.55,
+    "answered": 0.8549407114624505,
+    "accuracy": 0.7406380027739251
+   },
+   {
+    "threshold": 0.6,
+    "answered": 0.7972332015810276,
+    "accuracy": 0.7615270203272186
+   },
+   {
+    "threshold": 0.65,
+    "answered": 0.7391304347826086,
+    "accuracy": 0.7754010695187166
+   },
+   {
+    "threshold": 0.7,
+    "answered": 0.6782608695652174,
+    "accuracy": 0.7907925407925408
+   },
+   {
+    "threshold": 0.75,
+    "answered": 0.6071146245059289,
+    "accuracy": 0.8059895833333334
+   },
+   {
+    "threshold": 0.8,
+    "answered": 0.5407114624505929,
+    "accuracy": 0.8260233918128655
+   },
+   {
+    "threshold": 0.85,
+    "answered": 0.44940711462450594,
+    "accuracy": 0.841688654353562
+   },
+   {
+    "threshold": 0.9,
+    "answered": 0.3482213438735178,
+    "accuracy": 0.8694665153234961
+   },
+   {
+    "threshold": 0.95,
+    "answered": 0.21383399209486165,
+    "accuracy": 0.9149722735674677
+   }
+  ],
+  "hawkesbury": [
+   {
+    "threshold": 0.3,
+    "answered": 1.0,
+    "accuracy": 0.7432432432432432
+   },
+   {
+    "threshold": 0.35,
+    "answered": 1.0,
+    "accuracy": 0.7432432432432432
+   },
+   {
+    "threshold": 0.4,
+    "answered": 0.9887387387387387,
+    "accuracy": 0.7517084282460137
+   },
+   {
+    "threshold": 0.45,
+    "answered": 0.9662162162162162,
+    "accuracy": 0.7599067599067599
+   },
+   {
+    "threshold": 0.5,
+    "answered": 0.9279279279279279,
+    "accuracy": 0.7669902912621359
+   },
+   {
+    "threshold": 0.55,
+    "answered": 0.8693693693693694,
+    "accuracy": 0.7875647668393783
+   },
+   {
+    "threshold": 0.6,
+    "answered": 0.8130630630630631,
+    "accuracy": 0.8060941828254847
+   },
+   {
+    "threshold": 0.65,
+    "answered": 0.740990990990991,
+    "accuracy": 0.8328267477203647
+   },
+   {
+    "threshold": 0.7,
+    "answered": 0.6531531531531531,
+    "accuracy": 0.8344827586206897
+   },
+   {
+    "threshold": 0.75,
+    "answered": 0.5855855855855856,
+    "accuracy": 0.8461538461538461
+   },
+   {
+    "threshold": 0.8,
+    "answered": 0.5022522522522522,
+    "accuracy": 0.8609865470852018
+   },
+   {
+    "threshold": 0.85,
+    "answered": 0.4369369369369369,
+    "accuracy": 0.8711340206185567
+   },
+   {
+    "threshold": 0.9,
+    "answered": 0.32432432432432434,
+    "accuracy": 0.8958333333333334
+   },
+   {
+    "threshold": 0.95,
+    "answered": 0.19144144144144143,
+    "accuracy": 0.8941176470588236
+   }
+  ],
+  "brisbane": [
+   {
+    "threshold": 0.3,
+    "answered": 1.0,
+    "accuracy": 0.717687074829932
+   },
+   {
+    "threshold": 0.35,
+    "answered": 1.0,
+    "accuracy": 0.717687074829932
+   },
+   {
+    "threshold": 0.4,
+    "answered": 0.9829931972789115,
+    "accuracy": 0.726643598615917
+   },
+   {
+    "threshold": 0.45,
+    "answered": 0.9455782312925171,
+    "accuracy": 0.7410071942446043
+   },
+   {
+    "threshold": 0.5,
+    "answered": 0.9013605442176871,
+    "accuracy": 0.7433962264150943
+   },
+   {
+    "threshold": 0.55,
+    "answered": 0.8401360544217688,
+    "accuracy": 0.757085020242915
+   },
+   {
+    "threshold": 0.6,
+    "answered": 0.7755102040816326,
+    "accuracy": 0.7807017543859649
+   },
+   {
+    "threshold": 0.65,
+    "answered": 0.7006802721088435,
+    "accuracy": 0.7961165048543689
+   },
+   {
+    "threshold": 0.7,
+    "answered": 0.608843537414966,
+    "accuracy": 0.8268156424581006
+   },
+   {
+    "threshold": 0.75,
+    "answered": 0.5204081632653061,
+    "accuracy": 0.8562091503267973
+   },
+   {
+    "threshold": 0.8,
+    "answered": 0.46258503401360546,
+    "accuracy": 0.8602941176470589
+   },
+   {
+    "threshold": 0.85,
+    "answered": 0.336734693877551,
+    "accuracy": 0.8585858585858586
+   },
+   {
+    "threshold": 0.9,
+    "answered": 0.22108843537414966,
+    "accuracy": 0.9076923076923077
+   },
+   {
+    "threshold": 0.95,
+    "answered": 0.10884353741496598,
+    "accuracy": 0.90625
+   }
+  ]
+ },
+ "disagreements": [
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "juice boxes",
+   "b_name": "Juice boxes",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "disposable plastic cups",
+   "b_name": "Plastic cups - disposable",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "suitcase",
+   "b_name": "Suitcase",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "air compressor",
+   "b_name": "Air Compressor",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "metal bed frame",
+   "b_name": "Bed Frame (metal)",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "coffee grounds",
+   "b_name": "Coffee grounds",
+   "a_label": "organics",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "food waste",
+   "b_name": "Food waste",
+   "a_label": "organics",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "grass clippings",
+   "b_name": "Grass clippings",
+   "a_label": "drop-off",
+   "b_label": "organics",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "disposable plastic plates",
+   "b_name": "Plastic plates - disposable",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "porcelain sink",
+   "b_name": "Porcelain sink",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "sawdust",
+   "b_name": "Sawdust",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "shredded paper",
+   "b_name": "Shredded paper",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "watch",
+   "b_name": "Watch",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "animal droppings",
+   "b_name": "Animal droppings",
+   "a_label": "organics",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "tiles",
+   "b_name": "Tiles",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "wood",
+   "b_name": "Wood",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "hawkesbury",
+   "a_name": "wood chips",
+   "b_name": "Wood chips",
+   "a_label": "organics",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "coffee grounds",
+   "b_name": "Coffee grounds",
+   "a_label": "organics",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "food waste",
+   "b_name": "Food waste",
+   "a_label": "organics",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "grass clippings",
+   "b_name": "Grass clippings",
+   "a_label": "drop-off",
+   "b_label": "organics",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "plastic cutlery",
+   "b_name": "Plastic cutlery",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "plastic shopping bags",
+   "b_name": "Shopping bags (plastic)",
+   "a_label": "recycling",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "syringes",
+   "b_name": "Syringes",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "toys",
+   "b_name": "Toys",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "toronto",
+   "b_city": "brisbane",
+   "a_name": "Tupperware",
+   "b_name": "Tupperware",
+   "a_label": "recycling",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "hawkesbury",
+   "b_city": "brisbane",
+   "a_name": "Palm fronds",
+   "b_name": "Palm fronds",
+   "a_label": "garbage",
+   "b_label": "organics",
+   "same": false
+  },
+  {
+   "a_city": "hawkesbury",
+   "b_city": "brisbane",
+   "a_name": "Shredded paper",
+   "b_name": "Shredded paper",
+   "a_label": "garbage",
+   "b_label": "recycling",
+   "same": false
+  },
+  {
+   "a_city": "hawkesbury",
+   "b_city": "brisbane",
+   "a_name": "Smoke alarms / detectors",
+   "b_name": "Smoke alarms (detectors)",
+   "a_label": "drop-off",
+   "b_label": "garbage",
+   "same": false
+  },
+  {
+   "a_city": "hawkesbury",
+   "b_city": "brisbane",
+   "a_name": "Toys",
+   "b_name": "Toys",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  },
+  {
+   "a_city": "hawkesbury",
+   "b_city": "brisbane",
+   "a_name": "X-rays",
+   "b_name": "X-rays",
+   "a_label": "garbage",
+   "b_label": "drop-off",
+   "same": false
+  }
+ ],
+ "matched_pairs": {
+  "hawkesbury-brisbane": {
+   "pairs": 37,
+   "disagree": 5
+  },
+  "toronto-brisbane": {
+   "pairs": 35,
+   "disagree": 8
+  },
+  "toronto-hawkesbury": {
+   "pairs": 60,
+   "disagree": 17
+  }
+ }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Bin Here</title>
+<meta name="description" content="Type what is in your hand, pick your city, and get the bin your city actually wants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 12%22%3E%3Cpath d=%22M0 0h10v3H0zM1 3.5h8L8 12H2z%22 fill=%22%231f1d1a%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>Which Bin Here</span>
+  </a>
+  <nav class="cities" aria-label="Choose your city" id="cities"></nav>
+  <a class="proof-link" href="proof.html">Does it work?</a>
+</header>
+
+<main class="stage">
+  <section class="ask">
+    <label for="q" class="ask-label">What is in your hand?</label>
+    <form id="form" class="ask-row" autocomplete="off">
+      <input id="q" name="q" type="text" placeholder="juice box, pizza box, coffee grounds..." spellcheck="false">
+      <button type="submit">Sort it</button>
+    </form>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="curb" aria-live="polite">
+    <div class="curb-head">
+      <div>
+        <div class="eyebrow" id="cityRegion"></div>
+        <h1 id="verdict">Pick a city and type an item.</h1>
+        <p id="how" class="how"></p>
+      </div>
+      <div class="meter" id="meter" hidden>
+        <div class="meter-label">How sure</div>
+        <div class="meter-track"><div class="meter-fill" id="meterFill"></div><div class="meter-line" title="Answers below this line say not sure"></div></div>
+        <div class="meter-num" id="meterNum"></div>
+      </div>
+    </div>
+    <svg id="street" class="street" viewBox="0 40 1000 210" role="img" aria-label="The bins on your curb"></svg>
+    <div class="detail" id="detail"></div>
+  </section>
+
+  <section class="line">
+    <div class="line-head">
+      <h2>Across the city line</h2>
+      <p id="lineNote">The same item, checked against the other two cities' own lists.</p>
+    </div>
+    <div class="line-grid" id="lineGrid"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  Rules come from each city's open data: Toronto Waste Wizard (City of Toronto Open Data), Hawkesbury Waste Guide Material Search (Hawkesbury City Council) and What goes in my bins (Brisbane City Council). Always follow your city if it says otherwise.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
